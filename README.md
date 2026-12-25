@@ -6,7 +6,7 @@ Student engineer building deterministic microcontroller firmware, hardware-proto
 
 | Repository | Domain | Verified Engineering Proof |
 | :--- | :--- | :--- |
-| [LFR-RRC-Noida](https://github.com/Ojas-sta/LFR-RRC-Noida) | ESP32 Real-Time Firmware | Dual-core raw-C control engine: 1250 Hz (800 µs) loop on Core 1, zero heap allocation, 16-ch mux ADC, 20 kHz PWM, live Core 0 Wi-Fi/NVS tuning. |
+| [LFR-RRC-Noida](https://github.com/Ojas-sta/LFR-RRC-Noida) | STM32 Real-Time Firmware | Dual-core raw-C control engine: 1250 Hz (800 µs) loop on Core 1, zero heap allocation, 16-ch mux ADC, 20 kHz PWM, live Core 0 Wi-Fi/NVS tuning. |
 | [DPSI_TinkerTek](https://github.com/Ojas-sta/DPSI_TinkerTek) | Hardware Reverse Engineering | MIT-licensed open drivers & I2C register maps (`0x0F`, `0x57`, `0x6F`, `0x3C`) for s4s ICRobot, ICBricks, ESP32-S3, and Arduino Uno R4 WiFi. |
 | [autoguard-dms](https://github.com/Ojas-sta/autoguard-dms) | Edge Computer Vision | Shared HAL across macOS, ARM64/AMD64 Docker, and Raspberry Pi 4B; 478-pt MediaPipe FaceLandmarker + SolvePnP head pose, 71/71 unit tests passing. |
 | [WheelStampFly-M5](https://github.com/Ojas-sta/WheelStampFly-M5) | Aerial Robotics / Flight Stack | Custom ESP32-S3 brushless drone avionics replacing STM32 FC: BMI270, BMP280, BMM150, PMW3901 optical flow, STP23L LiDAR, VL53L3CX ToF, Betaflight GUI. |
