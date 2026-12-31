@@ -2,6 +2,10 @@
 
 Student engineer building deterministic microcontroller firmware, hardware-protocol drivers, containerized edge vision pipelines, and robotics software systems.
 
+#### Upstream Open-Source Contributions
+
+- **[betaflight/betaflight#16254](https://github.com/betaflight/betaflight/pull/16254)** *(Merged, Dec 2026)* — Fix SITL IMU mutex initialization during startup (`8028d13`).
+
 #### Pinned Builds
 
 | Repository | Domain | Verified Engineering Proof |
